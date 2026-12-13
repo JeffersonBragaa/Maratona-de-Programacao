@@ -7,8 +7,6 @@ Remoto configurado: `git@github.com:JeffersonBragaa/Maratora-de-Programacao.git`
 
 ## Completude e unidade de contagem
 
-Aqui vai comecar 
-
 Inventário do acervo acadêmico concluído: **179 arquivos**, incluindo **152 códigos**, **13 PDFs** e **9 HTMLs**. Configurações ocultas, objetos Git e esta própria auditoria não entram nessa contagem. Nenhum material acadêmico enumerado foi inacessível ao sistema de arquivos.
 
 Catálogo: **154 unidades de problema identificadas por conteúdo**, mais **2 registros incompletos sem identidade determinada** e **6 exemplos de implementação**; total **162 linhas de dados**. São unidades internas deduplicadas, não 154 IDs oficiais comprovados. Apenas seis IDs Beecrowd estão diretamente comprovados nas imagens dos slides. A quantidade definitiva de exercícios oficiais distintos permanece **não determinada** onde faltam enunciados ou há nomes conflitantes.

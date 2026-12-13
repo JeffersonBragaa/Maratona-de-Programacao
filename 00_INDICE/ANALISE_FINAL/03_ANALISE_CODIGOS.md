@@ -5,7 +5,6 @@ Foram examinados 152 arquivos de código. `compilacao.json` preserva comandos e 
 16 programas receberam campanhas de execução, com timeout de quatro segundos e `-D_GLIBCXX_DEBUG`. Resultados: sete campanhas compatíveis com seus oráculos limitados, seis divergências e três abortos por acesso inválido. Uma campanha contém 100 casos aleatórios. Esses números contam programas/campanhas, não aceites. Nenhuma evidência de aceitação em juiz foi encontrada.
 
 ## Achados reproduzidos
-kkkkkkk
 
 | Arquivo e linhas | Evidência observada | Interpretação e confiança |
 |---|---|---|
